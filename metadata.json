@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Completed Orbit: AI YouTube Quiz Video Generator",
+  "description": "An AI-powered application to generate complete scripts, voice-overs, and visual concepts for educational YouTube quiz videos for the 'Pro' channel. Utilizes Gemini for content creation and natural-sounding text-to-speech.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
